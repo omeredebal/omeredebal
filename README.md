@@ -24,8 +24,8 @@
  
 | App | What it is | Stack | Get it |
 |---|---|---|---|
-| **Chaos Loop** | Hybrid-casual game that rotates through five mini-games in a single run | React · TypeScript · Firebase · RevenueCat · AdMob | [App Store](CHAOS_LOOP_APP_STORE_URL) · [Google Play](CHAOS_LOOP_PLAY_URL) |
-| **Ezan Vakti: Namaz & Kâbe** | Prayer times app, built natively | Swift · Kotlin | [App Store](https://apps.apple.com/tr/app/ezan-vakti-namaz-kabe/id6815334763) |
+| **Chaos Loop** | Hybrid-casual game that rotates through five mini-games in a single run | React · TypeScript · Firebase · RevenueCat · AdMob | [App Store](https://apps.apple.com/app/chaos-loop/id6786032530) · [Google Play](https://play.google.com/store/apps/details?id=com.omeredebal.chaosloop) |
+| **Ezan Vakti: Namaz & Kâbe** | Prayer times app, built natively | Swift · Kotlin | [App Store](https://apps.apple.com/app/ezan-vakti-namaz-kabe/id6815334763) |
  
 ## Featured Projects
  
