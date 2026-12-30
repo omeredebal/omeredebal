@@ -18,7 +18,6 @@
 - 🎓 B.Sc. in Software Engineering, Istanbul Sabahattin Zaim University (2021–2026)
 - 📱 Independent app developer under **EDBL STUDIOS**
 - 🧠 Focused on applied AI: computer vision, NLP and RAG systems
-- 💼 Open to **Software Engineer / AI Engineer** opportunities · Bursa, Türkiye
  
 ## Shipped Apps
  
